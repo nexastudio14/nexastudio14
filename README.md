@@ -35,3 +35,9 @@ Payment first. No free trial.
 - Email: alishahkarbala12@gmail.com
 
 Message us on WhatsApp or email us to discuss your project.
+
+- [Nexa Blog](https://sites.google.com/view/nexa-creative-studio/blog) — graphic design, website development, video editing and Agentra tips from Sialkot
+- [Christmas Printables](https://sites.google.com/view/nexa-creative-studio/christmas-printables) — printable cards, gift tags, planners and decor
+- [All Platforms](https://sites.google.com/view/nexa-creative-studio/all-platforms) — find Nexa Creative Studio everywhere
+- Studio email: nexacreativestudio17@gmail.com
+- YouTube: https://youtube.com/@nexacreativestudio1
