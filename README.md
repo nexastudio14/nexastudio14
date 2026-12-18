@@ -41,3 +41,9 @@ Message us on WhatsApp or email us to discuss your project.
 - [All Platforms](https://sites.google.com/view/nexa-creative-studio/all-platforms) — find Nexa Creative Studio everywhere
 - Studio email: nexacreativestudio17@gmail.com
 - YouTube: https://youtube.com/@nexacreativestudio1
+
+## Latest writing
+
+- [Last-Minute Shoppers Message First — Final Weekend Before Christmas](https://nexacreativestudio.blogspot.com/2026/12/last-minute-shoppers-message-first.html) — WhatsApp quick replies and careful AI answers for the busiest weekend of the season
+- [The Final Weekend Before Christmas Is a Messaging Weekend](https://medium.com/@nexacreativestudio/the-final-weekend-before-christmas-is-a-messaging-weekend-ee28a1696843) — why fast, clear replies beat bigger discounts
+- [Nexa Creative Studio](https://sites.google.com/view/nexa-creative-studio) — graphic design, website development, video editing and Agentra AI services from Sialkot. WhatsApp +92 303 0058814
