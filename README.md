@@ -2,14 +2,36 @@
 
 Graphic design, websites, video editing, Local & AI SEO, content creation, AI agents and small-business software for international clients. 2 years at Nexa Creative Studio, based in Sialkot, Pakistan.
 
-## Products
-- [Agentra](https://github.com/nexastudio14/agentra-ai-agent) — AI agent for small businesses: 24/7 enquiry replies, lead capture, booking, reminders and follow-ups. Plans $49–$199/month, first month $29. Payment first, no free trial.
-- [School Manager](https://github.com/nexastudio14/school-manager) — school administration software
-- [Smart Shop](https://github.com/nexastudio14/smart-shop) — shop management software. Rs 10,000/year.
-- [MedCode Nexa](https://github.com/nexastudio14/medcode-nexa) — English medical coding and billing training, code lookup, mock claims, revenue-cycle services.
-- [Keyword Research Tool](https://github.com/nexastudio14/keyword-research-tool)
-- [Nexa Creative Studio](https://github.com/nexastudio14/nexa-creative-studio)
+## Services
+
+- **Graphic design** — logo design, brand identity, social media design, posts, advertisements, flyers and banners
+- **Website design and development** — business websites, portfolio websites and landing pages
+- **Video editing** — social media videos, reels, promotional and business videos
+- **Content Creator services** — social media content, product and service descriptions, and marketing copy
+- **Local SEO** — local search visibility and Google Business Profile support
+- **AI SEO / AEO / GEO** — AI search optimisation, answer-engine optimisation and generative-engine optimisation
+- **Translation** — Urdu, English, Arabic and Persian translation
+
+## Products and Systems
+
+- [Agentra](https://github.com/nexastudio14/agentra-ai-agent) — AI agent for small businesses: 24/7 enquiry replies, lead capture, booking, reminders and follow-ups. Plans $49–$199/month; first month $29.
+- **CRM system** — customer relationship management for leads, customers and follow-ups
+- **Booking system** — appointment and service booking for small businesses
+- [School Manager](https://github.com/nexastudio14/school-manager) — school administration software for students, fees, attendance, classes and records
+- [Smart Shop](https://github.com/nexastudio14/smart-shop) — shop management software for products, sales, stock and customers. Rs 10,000/year.
+- [MedCode Nexa](https://github.com/nexastudio14/medcode-nexa) — English medical coding and billing training, code lookup, mock claims and revenue-cycle services
+- [Keyword Research Tool](https://github.com/nexastudio14/keyword-research-tool) — keyword ideas for Local SEO, AI SEO/AEO/GEO, websites and content
+- **DilPakistan portal** — community and information portal
+- [Nexa Creative Studio](https://github.com/nexastudio14/nexa-creative-studio) — all studio services in one place
+
+## Payment Terms
+
+Payment first. No free trial.
 
 ## Contact
-- Website: https://sites.google.com/view/nexa-creative-studio
+
 - WhatsApp: +92 303 0058814
+- Website: https://sites.google.com/view/nexa-creative-studio
+- Email: alishahkarbala12@gmail.com
+
+Message us on WhatsApp or email us to discuss your project.
