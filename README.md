@@ -63,3 +63,8 @@ Message us on WhatsApp or email us to discuss your project.
 - [Last-Minute Shoppers Message First — Final Weekend Before Christmas](https://nexacreativestudio.blogspot.com/2026/12/last-minute-shoppers-message-first.html) — WhatsApp quick replies and careful AI answers for the busiest weekend of the season
 - [The Final Weekend Before Christmas Is a Messaging Weekend](https://medium.com/@nexacreativestudio/the-final-weekend-before-christmas-is-a-messaging-weekend-ee28a1696843) — why fast, clear replies beat bigger discounts
 - [Nexa Creative Studio](https://sites.google.com/view/nexa-creative-studio) — graphic design, website development, video editing and Agentra AI services from Sialkot. WhatsApp +92 303 0058814
+
+
+## Nexa App Prices
+
+Three business apps by Nexa Creative Studio — now with final yearly prices: ExportDesk — export documents made simple: commercial invoice, packing list, carton labels and dispatch checklist. Rs 12,000/year in Pakistan, $49/year international. OrderDesk — WhatsApp and COD order management: order pipeline, customer messages, courier labels and credit ledger. Rs 6,000/year in Pakistan, $29/year international. PaperDesk — question bank and exam paper builder with shuffled Sets A-D, answer keys and A4 print. Rs 3,600/year for teachers, Rs 12,000/year for schools in Pakistan; $19/year teacher, $49/year school international. Payment first. No free trial. Order on Contra: https://contra.com/s/qM6OmO2N-export-desk-order-desk-and-paper-desk-apps-by-nexa WhatsApp: +92 303 0058814 Website: https://sites.google.com/view/nexa-creative-studio
