@@ -81,3 +81,6 @@ Three business apps by Nexa Creative Studio — now with final yearly prices: Ex
 ## Now on the Microsoft Store
 
 Now available on the Microsoft Store: Keyword Research Tool by Nexa. Expand a seed keyword into related keyword ideas, group them by search intent, and export to CSV. Free download. Access is by invitation code — message us on WhatsApp to request yours. Microsoft Store: https://apps.microsoft.com/detail/9pcqwhcs0t2p?hl=en-US&gl=US WhatsApp: +92 303 0058814 Website: https://sites.google.com/view/nexa-creative-studio #MicrosoftStore #KeywordResearch #SEO #SmallBusiness #NexaCreativeStudi
+
+- [Keyword Research Tool by Nexa](https://sites.google.com/view/nexa-creative-studio/keyword-research-tool) — keyword ideas and search intent research for small businesses.
+- [Prompt Workflow Setup](https://sites.google.com/view/nexa-creative-studio/prompt-workflow-setup) — AI prompt workflows for small business content and daily tasks by Nexa.
