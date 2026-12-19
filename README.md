@@ -68,3 +68,8 @@ Message us on WhatsApp or email us to discuss your project.
 ## Nexa App Prices
 
 Three business apps by Nexa Creative Studio — now with final yearly prices: ExportDesk — export documents made simple: commercial invoice, packing list, carton labels and dispatch checklist. Rs 12,000/year in Pakistan, $49/year international. OrderDesk — WhatsApp and COD order management: order pipeline, customer messages, courier labels and credit ledger. Rs 6,000/year in Pakistan, $29/year international. PaperDesk — question bank and exam paper builder with shuffled Sets A-D, answer keys and A4 print. Rs 3,600/year for teachers, Rs 12,000/year for schools in Pakistan; $19/year teacher, $49/year school international. Payment first. No free trial. Order on Contra: https://contra.com/s/qM6OmO2N-export-desk-order-desk-and-paper-desk-apps-by-nexa WhatsApp: +92 303 0058814 Website: https://sites.google.com/view/nexa-creative-studio
+
+
+## Now on the Microsoft Store
+
+Now available on the Microsoft Store: Keyword Research Tool by Nexa. Expand a seed keyword into related keyword ideas, group them by search intent, and export to CSV. Free download. Access is by invitation code — message us on WhatsApp to request yours. Microsoft Store: https://apps.microsoft.com/detail/9pcqwhcs0t2p?hl=en-US&gl=US WhatsApp: +92 303 0058814 Website: https://sites.google.com/view/nexa-creative-studio #MicrosoftStore #KeywordResearch #SEO #SmallBusiness #NexaCreativeStudio
