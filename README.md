@@ -98,3 +98,20 @@ Payment-first for confirmed projects.
 ## Digital Products
 
 - [Small Business WhatsApp + Google Review Kit](https://karbalaqueen.gumroad.com/l/lnhfpe) — WhatsApp reply templates for 14 situations in Urdu, English and Arabic, 30 social media templates, a Google review QR card, a 30-day content calendar, an invoice template and a setup guide. One-time price: $24 on Gumroad. Questions? WhatsApp: +92 303 0058814
+
+## Nation Peak Game - Now Live on Playgama
+
+Nation Peak Game is now live on Playgama. Play free in your browser - one region, six moves a day, can you reach the Peak?
+
+How to play:
+
+1. Choose Nation
+2. Build
+3. Grow Economy
+4. Complete Missions
+5. Reach The Peak
+
+**Click to play Nation Peak: https://playgama.com/game/holyxoxglprsed**
+
+Nexa Creative Studio
+WhatsApp: +92 303 0058814
