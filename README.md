@@ -115,3 +115,9 @@ How to play:
 
 Nexa Creative Studio
 WhatsApp: +92 303 0058814
+
+
+## New Nexa Games
+- **Fruit Merge Nexa** — merge fruits, 50 levels + endless mode, play free in your browser: https://playgama.ai/play/2b4gpyxjcb7fni
+- **Arena of Legends Nexa** — original 5v5 MOBA-style browser game: https://playgama.ai/play/cfzjvokjkcxfqw
+- More services and products by [Nexa Creative Studio](https://sites.google.com/view/nexa-creative-studio) — graphic design, websites, video editing and Local SEO in Sialkot. WhatsApp: +92 303 0058814
