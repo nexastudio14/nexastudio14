@@ -93,3 +93,8 @@ Payment-first for confirmed projects.
 - [Website Developer in Sialkot](https://sites.google.com/view/nexa-creative-studio/website-developer-in-sialkot)
 - [Video Editor in Sialkot](https://sites.google.com/view/nexa-creative-studio/video-editor-in-sialkot)
 - [Local SEO in Sialkot](https://sites.google.com/view/nexa-creative-studio/local-seo-in-sialkot)
+
+
+## Digital Products
+
+- [Small Business WhatsApp + Google Review Kit](https://karbalaqueen.gumroad.com/l/lnhfpe) — WhatsApp reply templates for 14 situations in Urdu, English and Arabic, 30 social media templates, a Google review QR card, a 30-day content calendar, an invoice template and a setup guide. One-time price: $24 on Gumroad. Questions? WhatsApp: +92 303 0058814
