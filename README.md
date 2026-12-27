@@ -29,7 +29,7 @@ Graphic design, websites, video editing, Local & AI SEO, content creation, AI ag
 - [Smart Shop](https://github.com/nexastudio14/smart-shop) — shop management software for products, sales, stock and customers. Rs 10,000/year.
 - [MedCode Nexa](https://github.com/nexastudio14/medcode-nexa) — English medical coding and billing training, code lookup, mock claims and revenue-cycle services
 - [Keyword Research Tool](https://github.com/nexastudio14/keyword-research-tool) — keyword ideas for Local SEO, AI SEO/AEO/GEO, websites and content
-- **DilPakistan portal** — community and information portal
+- [Nexa Creative Studio store on DilPakistan](https://dilpakistan.com/sialkot/store/nexa-creative-studio) — Nexa services store in Sialkot, Pakistan. Payment first; no free work or free trial.
 - [Nexa Creative Studio](https://github.com/nexastudio14/nexa-creative-studio) — all studio services in one place
 
 
