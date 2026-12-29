@@ -67,12 +67,6 @@ Message us on WhatsApp or email us to discuss your project.
 
 
 
-## Guest Posting & Outreach
-
-- **Guest Posting & Outreach** — relevant blog research, tailored editor pitches, an original article and follow-up through editorial review. **$49 per placement for outreach + article**, or contact us for a custom quote: https://contra.com/s/gNXFekYP-guest-posting-and-outreach-article-editor-pitch
-- Payment is required before work begins; no free trial. We do not guarantee domain authority, traffic, rankings or acceptance by any publication, and we do not use spam, private blog networks (PBNs), or paid links disguised as editorial content.
-- WhatsApp: +92 303 0058814 · Email: nexacreativestudio17@gmail.com
-
 ## Nexa App Prices
 
 Three business apps by Nexa Creative Studio — now with final yearly prices: ExportDesk — export documents made simple: commercial invoice, packing list, carton labels and dispatch checklist. Rs 12,000/year in Pakistan, $49/year international. OrderDesk — WhatsApp and COD order management: order pipeline, customer messages, courier labels and credit ledger. Rs 6,000/year in Pakistan, $29/year international. PaperDesk — question bank and exam paper builder with shuffled Sets A-D, answer keys and A4 print. Rs 3,600/year for teachers, Rs 12,000/year for schools in Pakistan; $19/year teacher, $49/year school international. Payment first. No free trial. Order on Contra: https://contra.com/s/qM6OmO2N-export-desk-order-desk-and-paper-desk-apps-by-nexa WhatsApp: +92 303 0058814 Website: https://sites.google.com/view/nexa-creative-studio
